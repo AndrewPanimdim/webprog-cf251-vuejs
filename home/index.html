@@ -4,143 +4,73 @@
   <title>My first Vue page</title>
   <link rel="stylesheet" href="css/style.css?version=0.1">
   <link rel="stylesheet" href="css/css-grid.css?version=0.2">
-<link rel="stylesheet" href="css/flexbox.css?version=0.1">
+  <link rel="stylesheet" href="css/flexbox.css?version=0.1">
 </head>
+<body>
 
-    <header>
-        <h1>ANDREW PANIMDIM</h1>
+<h1>Vue Example</h1>
 
-        <nav>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#experience">Experience</a>
-            <a href="#interests">Interests</a>
-            <a href="#goals">Goals</a>
-            <a href="#gallery">Gallery</a>
-        </nav>
-    </header>
+<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
 
-    <main>
+<div id="app">
+  {{ message }}
+</div>
 
-        <!-- ABOUT ME -->
-        <section class="profile" id="about">
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="js/vue.js"></script>
 
-            <img src="https://i.pinimg.com/736x/9a/0f/b7/9a0fb77763ed494a5a7af3d2c21ae3a5.jpg"
-                 alt="Andrew's profile picture">
+<h1>Personal Profile Web page of Andrew Panimdim</h1>
 
-            <div class="profile-info">
-                <p class="subtitle">PERSONAL PROFILE</p>
+<div class="container">
+  <div>1
 
-                <h2>Hello, I'm Andrew.</h2>
+    About Me<br>
+    Hello, I'm Andrew. I am a BS Computer Science student at NU - APC. I enjoy learning and creating software.<br>
 
-                <p>
-                    I am a BS Computer Science student at NU - APC.
-                    I enjoy learning and creating software.
-                </p>
-            </div>
+  </div>
+  <div>2
+    Education / Achievements<br>
 
-        </section>
+    <div class="container2">
+      <div>1 Course: BS Computer Science Major in Cybersecurity and Forensics at NU - APC (Current)</div>
+      <div>2 Senior High School: NU - APC (Graduated with High Honors)</div>
+    </div>
 
+  </div>
+  <div>3
 
-        <!-- FLEXBOX CONTENT CONTAINER -->
-        <div class="content-container">
+    IT Experience<br>
+    Web Developer & UI/UX Team Member - APC - NAMFREL BARMM's First Parliamentary Election<br>
+    Built side projects during first year of college, mainly using JavaScript<br>
 
-            <!-- EDUCATION -->
-            <section id="education" class="content-card">
+  </div>  
+  <div>4
+    Hobbies & Interests<br>
+    Playing basketball<br>
+    Drinking coffee<br>
+    Listening to music<br>
+    Running<br>
+    Learning new things<br>
 
-                <p class="number">01 / EDUCATION</p>
+  </div>
+  <div>5
 
-                <h2>Education & Achievements</h2>
+    Goals In Life / Dream<br>
+    To become a skilled software developer, cybersecurity professional, and AI engineer<br>
+    To build useful applications and develop solutions that make a difference<br>
 
-                <p>
-                    I am currently pursuing a Bachelor of Science in
-                    Computer Science Major in Cybersecurity and Forensics
-                    at NU - APC. I also took my Senior High School in the
-                    same institution, graduating with High Honors.
-                </p>
+  </div>
+  <div>6  
 
-            </section>
+    Picture Gallery<br>
+    <img src="https://i.pinimg.com/736x/9a/0f/b7/9a0fb77763ed494a5a7af3d2c21ae3a5.jpg" alt="Andrew's profile picture" width="500" height="600">
+    <img src="https://image.okayplayer.com/345838.webp?imageId=345838&width=960&height=792&format=jpg" alt="Gallery image 1" width="500" height="600">
+    <img src="https://cdn-images.dzcdn.net/images/cover/7ce6b8452fae425557067db6e6a1cad5/1900x1900-000000-80-0-0.jpg" alt="Gallery image 2" width="500" height="600">
 
-
-            <!-- EXPERIENCE -->
-            <section id="experience" class="content-card">
-
-                <p class="number">02 / EXPERIENCE</p>
-
-                <h2>IT Experience</h2>
-
-                <p>
-                    I don't have much experience yet, but I recently
-                    worked as a web developer and UI/UX team member for
-                    APC - NAMFREL BARMM's first parliamentary election.
-                    I also built a couple of side projects during my
-                    first year of college, mainly using JavaScript.
-                </p>
-
-            </section>
-
-
-            <!-- HOBBIES -->
-            <section id="interests" class="content-card">
-
-                <p class="number">03 / INTERESTS</p>
-
-                <h2>Hobbies & Interests</h2>
-
-                <p>
-                    I enjoy playing basketball, drinking coffee,
-                    listening to music, running, and learning new things.
-                </p>
-
-            </section>
-
-
-            <!-- GOALS -->
-            <section id="goals" class="content-card">
-
-                <p class="number">04 / FUTURE</p>
-
-                <h2>Goals & Dreams</h2>
-
-                <p>
-                    My goal is to become a skilled software developer,
-                    cybersecurity professional, and AI engineer.
-                    I want to build useful applications and develop
-                    solutions that make a difference.
-                </p>
-
-            </section>
-
-        </div>
-
-
-        <!-- GALLERY -->
-        <section id="gallery">
-
-            <p class="number">05 / GALLERY</p>
-
-            <h2>Picture Gallery</h2>
-
-            <div class="gallery">
-
-                <img
-                    src="https://image.okayplayer.com/345838.webp?imageId=345838&width=960&height=792&format=jpg"
-                    alt="Gallery image 1">
-
-                <img
-                    src="https://cdn-images.dzcdn.net/images/cover/7ce6b8452fae425557067db6e6a1cad5/1900x1900-000000-80-0-0.jpg"
-                    alt="Gallery image 2">
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <footer>
-        <p>© 2026 Andrew Panimdim</p>
-        <a href="#about">Back to top ↑</a>
-    </footer>
+  </div>  
+  <div>7</div>
+  <div>8</div>  
+</div>
 
 </body>
 </html>
