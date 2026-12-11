@@ -1,14 +1,22 @@
 .container2 {
   display: flex;
   flex-wrap: wrap;
-  background-color: DodgerBlue;
+  gap: 10px;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #161616;
+  border: 1px solid #292929;
+  border-radius: 6px;
 }
 
-.container2 div {
-  background-color: #f1f1f1;
-  width: 100px;
-  margin: 10px;
-  padding: 10px;
-  text-align: center;  
-  font-size: 30px;
+.container2 > div {
+  flex: 1 1 180px;
+  background-color: #242424;
+  border: 1px solid #3a3a3a;
+  border-radius: 4px;
+  padding: 12px;
+  color: #ddd;
+  text-align: left;
+  font-size: 12px;
+  line-height: 1.5;
 }
