@@ -1,15 +1,15 @@
 /* Base root scale */
 html {
-  font-size: 16px;
+  font-size: 14px;
 }
 
 #app {
   display: inline-block;
-  padding: 0.625em 0.9em;
-  font-size: clamp(1rem, 2.2vw, 1.5rem);
+  padding: 0.45em 0.75em;
+  font-size: clamp(0.8rem, 1.3vw, 1rem);
   background-color: lightgreen;
   color: #111;
-  border-radius: 0.375rem;
+  border-radius: 0.3rem;
 }
 
 * {
@@ -22,15 +22,15 @@ body {
   background: #111;
   color: #eee;
   font-family: Arial, sans-serif;
-  font-size: 1rem;
-  line-height: 1.6;
+  font-size: 0.8125rem;
+  line-height: 1.5;
 }
 
 /* HEADER */
 header {
   max-width: 40.625rem;
   margin: auto;
-  padding: 1.25rem;
+  padding: 1rem 1.25rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -39,8 +39,8 @@ header {
 }
 
 header h1 {
-  font-size: clamp(0.875rem, 1.5vw, 1.125rem);
-  letter-spacing: 0.125em;
+  font-size: clamp(0.75rem, 1vw, 0.875rem);
+  letter-spacing: 0.12em;
   margin: 0;
 }
 
@@ -54,7 +54,7 @@ nav a,
 footer a {
   color: #999;
   text-decoration: none;
-  font-size: 0.75rem;
+  font-size: 0.6875rem;
 }
 
 nav a:hover,
@@ -65,7 +65,7 @@ footer a:hover {
 /* MAIN */
 main {
   max-width: 37.5rem;
-  margin: 1.5rem auto;
+  margin: 1.25rem auto;
   padding: 0 1.25rem;
 }
 
@@ -73,13 +73,13 @@ main {
 .profile {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
-  padding: 1rem 0 1.875rem;
+  gap: 1.125rem;
+  padding: 0.875rem 0 1.5rem;
   border-bottom: 1px solid #292929;
 }
 
 .profile img {
-  width: clamp(4.5rem, 14vw, 5.625rem);
+  width: clamp(4rem, 12vw, 5rem);
   aspect-ratio: 1 / 1;
   height: auto;
   border-radius: 50%;
@@ -88,15 +88,15 @@ main {
 }
 
 .profile h2 {
-  font-size: clamp(1.25rem, 3vw, 1.5625rem);
-  margin: 0.3rem 0;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  margin: 0.25rem 0;
 }
 
 /* 3-COLUMN GRID CONTAINER */
 .container {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-auto-rows: minmax(5rem, auto);
+  grid-auto-rows: minmax(4.5rem, auto);
   background-color: #161616;
   border: 1px solid #292929;
   border-radius: 0.375rem;
@@ -109,10 +109,10 @@ main {
   background-color: #1b1b1b;
   border: 1px solid #333;
   border-radius: 0.375rem;
-  padding: 0.75rem;
+  padding: 0.65rem;
   color: #eee;
-  font-size: clamp(0.75rem, 1.4cqi, 0.875rem);
-  line-height: 1.5;
+  font-size: clamp(0.65rem, 0.95cqi, 0.75rem);
+  line-height: 1.45;
   text-align: left;
 }
 
@@ -132,9 +132,9 @@ main {
 .container2 {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.625rem;
-  margin-top: 0.625rem;
-  padding: 0.625rem;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
   background-color: #161616;
   border: 1px solid #292929;
   border-radius: 0.375rem;
@@ -142,15 +142,15 @@ main {
 }
 
 .container2 > div {
-  flex: 1 1 11.25rem;
+  flex: 1 1 10.5rem;
   background-color: #242424;
   border: 1px solid #3a3a3a;
   border-radius: 0.25rem;
-  padding: 0.75rem;
+  padding: 0.6rem;
   color: #ddd;
   text-align: left;
-  font-size: clamp(0.72rem, 2.2cqi, 0.85rem);
-  line-height: 1.5;
+  font-size: clamp(0.62rem, 1.5cqi, 0.72rem);
+  line-height: 1.4;
 }
 
 /* FLEXBOX CARD CONTAINER */
@@ -163,7 +163,7 @@ main {
   gap: 0.75rem;
   width: 100%;
   max-width: 26.25rem;
-  margin: 1.5rem auto;
+  margin: 1.25rem auto;
   container-type: inline-size;
 }
 
@@ -171,7 +171,7 @@ main {
 .content-card {
   flex: 0 1 12.1875rem;
   min-width: 0;
-  padding: 0.9375rem;
+  padding: 0.8rem;
   background: #1b1b1b;
   border: 1px solid #333;
   border-radius: 0.375rem;
@@ -179,18 +179,18 @@ main {
 
 .content-card .number {
   color: #777;
-  font-size: 0.625rem;
+  font-size: 0.5625rem;
   letter-spacing: 0.08em;
 }
 
 .content-card h2 {
-  font-size: clamp(0.95rem, 3.6cqi, 1.0625rem);
-  margin: 0.5rem 0;
+  font-size: clamp(0.78rem, 2.5cqi, 0.875rem);
+  margin: 0.35rem 0;
 }
 
 .content-card p {
   color: #aaa;
-  font-size: clamp(0.72rem, 2.6cqi, 0.78rem);
+  font-size: clamp(0.625rem, 1.8cqi, 0.6875rem);
   margin: 0;
 }
 
@@ -198,7 +198,7 @@ main {
 .subtitle,
 .number {
   color: #777;
-  font-size: 0.6875rem;
+  font-size: 0.5625rem;
   letter-spacing: 0.08em;
 }
 
@@ -214,21 +214,21 @@ section p {
 /* GALLERY */
 #gallery {
   border-top: 1px solid #292929;
-  padding-top: 1.25rem;
+  padding-top: 1.125rem;
 }
 
 .gallery {
   display: flex;
   flex-wrap: wrap;
   gap: 0.625rem;
-  margin-top: 0.9375rem;
+  margin-top: 0.75rem;
 }
 
 .gallery img {
   flex: 1 1 9.375rem;
   width: 100%;
   min-width: 0;
-  height: 8.125rem;
+  height: 7.5rem;
   object-fit: cover;
   border-radius: 0.3125rem;
 }
@@ -237,13 +237,13 @@ section p {
 footer {
   max-width: 37.5rem;
   margin: auto;
-  padding: 1.25rem;
+  padding: 1rem 1.25rem;
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.625rem;
   color: #777;
-  font-size: 0.75rem;
+  font-size: 0.6875rem;
 }
 
 /* MOBILE */
