@@ -5,6 +5,42 @@
   <link rel="stylesheet" href="css/style.css?version=0.1">
   <link rel="stylesheet" href="css/css-grid.css?version=0.2">
   <link rel="stylesheet" href="css/flexbox.css?version=0.1">
+  <style>
+    #vfor-app > div {
+      border: solid #333 1px;
+      width: 80%;
+      padding: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      background-color: #161616;
+      border-radius: 6px;
+    }
+
+    #vfor-app figure {
+      width: 110px;
+      padding: 10px;
+      margin: 10px;
+      background-color: #1b1b1b;
+      border: 1px solid #333;
+      border-radius: 5px;
+    }
+
+    #vfor-app figcaption {
+      text-align: center;
+      color: #eee;
+      font-size: 12px;
+      margin-top: 6px;
+    }
+
+    #vfor-app img {
+      width: 100%;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 4px;
+      display: block;
+    }
+  </style>
 </head>
 <body>
 
@@ -16,8 +52,44 @@
   {{ message }}
 </div>
 
+<h2>Example 'v-for' to create images and text</h2>
+<p>The 'v-for' directive is used to create images and text based on the 'galleryItems' array in the Vue instance.</p>
+
+<div id="vfor-app">
+  <div>
+    <figure v-for="x in galleryItems" :key="x.name">
+      <img v-bind:src="x.url" :alt="x.name">
+      <figcaption>{{ x.name }}</figcaption>
+    </figure>
+  </div>
+</div>
+
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <script src="js/vue.js"></script>
+<script>
+  const vforApp = Vue.createApp({
+    data() {
+      return {
+        galleryItems: [
+          {
+            name: "Andrew's Profile",
+            url: "https://i.pinimg.com/736x/9a/0f/b7/9a0fb77763ed494a5a7af3d2c21ae3a5.jpg"
+          },
+          {
+            name: "Gallery 1",
+            url: "https://image.okayplayer.com/345838.webp?imageId=345838&width=960&height=792&format=jpg"
+          },
+          {
+            name: "Gallery 2",
+            url: "https://cdn-images.dzcdn.net/images/cover/7ce6b8452fae425557067db6e6a1cad5/1900x1900-000000-80-0-0.jpg"
+          }
+        ]
+      };
+    }
+  });
+
+  vforApp.mount("#vfor-app");
+</script>
 
 <h1>Personal Profile Web page of Andrew Panimdim</h1>
 
